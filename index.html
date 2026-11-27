@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="Course.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>Course Explorer</h1>
+    <section>
+        <h2>Load Courses</h2>
+        <input type="file" id="fileInput" accept=".json">
+        <p id="errorMessage"></p>
+    </section>
+
+    <section>
+        <h2>Sort and Filter</h2>
+        <div class="controls">
+            <label for="departmentFilter">Department:</label>
+            <select id="departmentFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="levelFilter">Level:</label>
+            <select id="levelFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="creditsFilter">Credits:</label>
+            <select id="creditsFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="instructorFilter">Instructor:</label>
+            <select id="instructorFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label for="sortSelect">Sort By:</label>
+            <select id="sortSelect">
+                <option value="none">None</option>
+                <option value="id-asc">ID (A-Z)</option>
+                <option value="id-desc">ID (Z-A)</option>
+                <option value="title-asc">Title (A-Z)</option>
+                <option value="title-desc">Title (Z-A)</option>
+                <option value="semester-asc">Semester (Earliest first)</option>
+                <option value="semester-desc">Semester (Latest first)</option>
+            </select>
+        </div>
+    </section>
+
+    <main class="content">
+        <ul id="courseList"></ul>
+        <div id="courseDetails">Please select a course to see its details.</div>
+    </main>
+</body>
+
+</html>
